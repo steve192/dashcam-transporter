@@ -47,7 +47,7 @@ jobs:
       # Release tooling only: semantic-release needs a current Node.js, and the
       # application's Node.js (.nvmrc) is far too old for it.
       - name: Setup Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
 
@@ -156,7 +156,7 @@ jobs:
       # semantic-release's prepareCmd writes the release version into
       # backend/package.json with `npm version`, and @semantic-release/git commits it.
       - name: Setup Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
 
